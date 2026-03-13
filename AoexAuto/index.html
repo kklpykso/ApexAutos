@@ -1,0 +1,547 @@
+export default function ReadyWebsite() {
+  const integrantes = [
+    'Felipe Gabriel Monteiro Silva – CEO',
+    'Kauã Cardoso Rodrigues – Diretor Operacional',
+    'Rhuan Gustavo Xavier – Diretor Comercial',
+    'Victor Gabriel Dias – Diretor Administrativo e Financeiro',
+  ];
+
+  const valores = [
+    'Transparência em todas as negociações',
+    'Respeito com clientes, colaboradores e parceiros',
+    'Compromisso com qualidade e procedência',
+    'Ética profissional acima de qualquer venda',
+    'Responsabilidade social e ambiental',
+  ];
+
+  const etica = {
+    concorrencia: [
+      'Não divulgar informações falsas sobre empresas concorrentes.',
+      'Não praticar concorrência desleal ou copiar identidade de outras marcas.',
+      'Respeitar preços, campanhas e posicionamento do mercado com honestidade.',
+    ],
+    colaboradores: [
+      'Todos devem agir com respeito, sem discriminação, assédio ou favorecimento indevido.',
+      'É obrigatório cumprir horários, metas e responsabilidades com profissionalismo.',
+      'Informações internas e dados da empresa devem ser tratados com sigilo.',
+    ],
+    clientes: [
+      'Todo cliente deve receber atendimento claro, educado e sem promessas enganosas.',
+      'A empresa deve informar condições reais dos serviços, produtos, valores, prazos e garantias.',
+      'É proibido omitir defeitos, limitações do serviço, riscos ou informações relevantes ao cliente.',
+    ],
+    fornecedores: [
+      'Parcerias devem ser feitas com base em confiança, contrato e clareza nas condições.',
+      'É proibido receber vantagens pessoais em troca de favorecimento comercial.',
+      'Pagamentos e negociações devem seguir o que foi acordado formalmente.',
+    ],
+  };
+
+  const violacoes = [
+    {
+      situacao: 'Colaborador promete um resultado impossível no serviço apenas para fechar a venda.',
+      infracao: 'Violação do dever de transparência com o cliente e propaganda enganosa.',
+      punicao: 'Advertência formal, suspensão e desligamento em caso de reincidência.',
+    },
+    {
+      situacao: 'Colaborador trata cliente de forma desrespeitosa ou discriminatória.',
+      infracao: 'Violação das regras de conduta e respeito.',
+      punicao: 'Advertência imediata, treinamento obrigatório e possível suspensão.',
+    },
+    {
+      situacao: 'Funcionário recebe vantagem indevida de fornecedor para priorizar uma marca sem autorização.',
+      infracao: 'Quebra de ética profissional e conflito de interesses.',
+      punicao: 'Suspensão, investigação interna e demissão por justa causa conforme gravidade.',
+    },
+  ];
+
+  const cargos = [
+    ['CEO – Felipe Gabriel Monteiro Silva', 'Lidera a empresa, define estratégias, acompanha resultados e representa a Apex Auto.'],
+    ['Diretor de Operações – Kauã Cardoso Rodrigues', 'Coordena os serviços automotivos, organiza a execução e garante o padrão de qualidade.'],
+    ['Diretor de Marketing e Comercial – Rhuan Gustavo Xavier', 'Cuida das vendas, negociações, relacionamento com clientes, divulgação e expansão comercial.'],
+    ['Diretor de Finanças – Victor Gabriel Dias', 'Controla caixa, pagamentos, contratos, estoque e organização financeira da empresa.'],
+    ['Supervisor de Atendimento', 'Acompanha o contato com clientes, organiza orçamentos e garante um bom atendimento.'],
+    ['Supervisor Técnico', 'Supervisiona higienização, polimento, lavagem técnica e revitalização.'],
+    ['Aplicador de Envelopamento e Película', 'Executa envelopamento, acabamento e personalização visual.'],
+    ['Auxiliar de Lavagem', 'Atua na pré-lavagem, secagem, limpeza externa e apoio geral.'],
+    ['Auxiliar Administrativo', 'Faz cadastros, controla agenda, pagamentos e suporte interno.'],
+  ];
+
+  const servicos = [
+    {
+      nome: 'Lavagem Completa',
+      preco: 'A partir de R$ 50',
+      promo: 'Limpeza externa e interna com ótimo acabamento',
+      img: 'https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1200&q=80',
+    },
+    {
+      nome: 'Higienização Interna',
+      preco: 'A partir de R$ 120',
+      promo: 'Bancos, painéis, portas e detalhamento interno',
+      img: 'https://images.unsplash.com/photo-1485291571150-772bcfc10da5?auto=format&fit=crop&w=1200&q=80',
+    },
+    {
+      nome: 'Lavagem de Motor e Chassi',
+      preco: 'A partir de R$ 80',
+      promo: 'Limpeza cuidadosa com segurança e proteção',
+      img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80',
+    },
+    {
+      nome: 'Polimento Técnico',
+      preco: 'A partir de R$ 250',
+      promo: 'Mais brilho, correção visual e melhor acabamento',
+      img: 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1200&q=80',
+    },
+    {
+      nome: 'Envelopamento',
+      preco: 'Sob orçamento',
+      promo: 'Personalização visual com acabamento profissional',
+      img: 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80',
+    },
+    {
+      nome: 'Restauração de Plásticos',
+      preco: 'A partir de R$ 90',
+      promo: 'Recuperação de aparência e proteção das peças',
+      img: 'https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80',
+    },
+  ];
+
+  const produtos = [
+    {
+      nome: 'Shampoo Automotivo Vonixx',
+      preco: 'R$ 34,90',
+      promo: 'Ideal para lavagem segura e eficiente',
+      tipo: 'mock-shampoo',
+    },
+    {
+      nome: 'Spray Limpeza Interna',
+      preco: 'R$ 24,90',
+      promo: 'Limpeza prática para painel, plástico e acabamento',
+      tipo: 'mock-spray',
+    },
+    {
+      nome: 'Revitalizador de Plásticos',
+      preco: 'R$ 39,90',
+      promo: 'Mais brilho e proteção para partes plásticas',
+      img: 'https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80',
+    },
+    {
+      nome: 'Cera Líquida Automotiva',
+      preco: 'R$ 49,90',
+      promo: 'Proteção com brilho intenso para a pintura',
+      img: 'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80',
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-zinc-950 text-white">
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-zinc-950/90 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+          <div>
+            <p className="text-2xl font-black tracking-[0.25em]">APEX AUTO</p>
+            <p className="text-xs uppercase tracking-[0.35em] text-zinc-400">Estética Automotiva & Produtos</p>
+          </div>
+          <nav className="hidden gap-6 text-sm md:flex">
+            <a href="#ficha" className="hover:text-zinc-300">Ficha Técnica</a>
+            <a href="#historia" className="hover:text-zinc-300">História</a>
+            <a href="#etica" className="hover:text-zinc-300">Ética</a>
+            <a href="#produtos" className="hover:text-zinc-300">Produtos</a>
+            <a href="#marketing" className="hover:text-zinc-300">Marketing</a>
+          </nav>
+        </div>
+      </header>
+
+      <section className="relative overflow-hidden border-b border-white/10">
+        <img
+          src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1600&q=80"
+          alt="Carro popular em ambiente urbano"
+          className="h-[70vh] w-full object-cover opacity-40"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-transparent" />
+        <div className="absolute inset-0 mx-auto flex max-w-7xl items-end px-6 pb-16">
+          <div className="max-w-3xl">
+            <p className="mb-3 text-sm font-medium uppercase tracking-[0.35em] text-zinc-400">Projeto empresarial</p>
+            <h1 className="text-4xl font-black leading-tight md:text-6xl">Excelência em estética automotiva, serviços especializados e fornecimento de produtos profissionais.</h1>
+            <p className="mt-6 max-w-2xl text-base leading-8 text-zinc-300 md:text-lg">
+              A Apex Auto é uma empresa focada em estética automotiva, serviços especializados e fornecimento de produtos profissionais, desenvolvida para apresentar uma estrutura organizada, visão empreendedora e compromisso com qualidade, atendimento e acessibilidade em Brazlândia.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <main className="mx-auto max-w-7xl space-y-16 px-6 py-16">
+        <section id="ficha" className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+          <h2 className="text-3xl font-bold">1. Ficha Técnica</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            <div className="rounded-3xl border border-white/10 bg-black/20 p-6">
+              <p><strong>Razão Social:</strong> Apex Auto Estética Automotiva e Comércio de Produtos Ltda.</p>
+              <p className="mt-3"><strong>Nome Fantasia:</strong> Apex Auto</p>
+              <p className="mt-3"><strong>Ramo:</strong> Estética automotiva e comércio de produtos</p>
+              <p className="mt-3"><strong>Atividade:</strong> Lavagem automotiva, higienização, polimento, revitalização, envelopamento, pintura, serviços especiais e fornecimento de produtos para estética automotiva.</p>
+              <p className="mt-3"><strong>Localização:</strong> Brazlândia – DF</p>
+              <p className="mt-3"><strong>Horário de funcionamento:</strong> Segunda a sábado, das 8h às 18h</p>
+            </div>
+            <div className="rounded-3xl border border-white/10 bg-black/20 p-6">
+              <p className="mb-4 font-semibold">Integrantes</p>
+              <ul className="space-y-3 text-zinc-300">
+                {integrantes.map((item) => (
+                  <li key={item}>• {item}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="historia" className="grid gap-6 md:grid-cols-2">
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">2. História da Empresa</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              A Apex Auto surgiu da união de seus sócios com o objetivo de criar uma empresa moderna em Brazlândia, focada em estética automotiva, cuidado com veículos do dia a dia e fornecimento de produtos de qualidade para clientes e profissionais da área. A empresa também nasceu fortalecida por uma parceria com a Vonixx, referência no segmento, atuando como fornecedora de produtos de estética automotiva e contribuindo para ampliar a qualidade dos serviços oferecidos. Com essa base, a Apex Auto foi criada para transformar o cenário local, levando mais acessibilidade, qualidade, confiança e variedade de soluções automotivas para Brazlândia.
+            </p>
+          </div>
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">3. Missão</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              Oferecer serviços de estética automotiva e produtos de qualidade com atendimento transparente, ético e eficiente, proporcionando confiança, cuidado e satisfação aos clientes, enquanto desenvolvemos uma empresa sólida e reconhecida pela excelência.
+            </p>
+            <h2 className="mt-10 text-3xl font-bold">4. Visão</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              Ser reconhecida no futuro como uma das empresas de estética automotiva de maior credibilidade em Brazlândia e região, destacando-se pela qualidade dos serviços, pela variedade de produtos e pelo relacionamento duradouro com clientes, colaboradores e parceiros.
+            </p>
+          </div>
+        </section>
+
+        <section className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+          <h2 className="text-3xl font-bold">5. Valores</h2>
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {valores.map((item) => (
+              <div key={item} className="rounded-3xl border border-white/10 bg-black/20 p-5 text-zinc-300">
+                {item}
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="etica" className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+          <h2 className="text-3xl font-bold">6. Código de Ética</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            <div className="rounded-3xl border border-white/10 p-6">
+              <h3 className="text-xl font-semibold">I. Concorrência</h3>
+              <ul className="mt-4 space-y-3 text-zinc-300">{etica.concorrencia.map((item) => <li key={item}>• {item}</li>)}</ul>
+            </div>
+            <div className="rounded-3xl border border-white/10 p-6">
+              <h3 className="text-xl font-semibold">II. Colaboradores</h3>
+              <ul className="mt-4 space-y-3 text-zinc-300">{etica.colaboradores.map((item) => <li key={item}>• {item}</li>)}</ul>
+            </div>
+            <div className="rounded-3xl border border-white/10 p-6">
+              <h3 className="text-xl font-semibold">III. Clientes</h3>
+              <ul className="mt-4 space-y-3 text-zinc-300">{etica.clientes.map((item) => <li key={item}>• {item}</li>)}</ul>
+            </div>
+            <div className="rounded-3xl border border-white/10 p-6">
+              <h3 className="text-xl font-semibold">IV. Fornecedores</h3>
+              <ul className="mt-4 space-y-3 text-zinc-300">{etica.fornecedores.map((item) => <li key={item}>• {item}</li>)}</ul>
+            </div>
+          </div>
+        </section>
+
+        <section className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+          <h2 className="text-3xl font-bold">7. Normas e Violação do Código de Ética</h2>
+          <div className="mt-8 space-y-5">
+            {violacoes.map((item) => (
+              <div key={item.situacao} className="rounded-3xl border border-white/10 bg-black/20 p-6">
+                <p><strong>Situação:</strong> {item.situacao}</p>
+                <p className="mt-3"><strong>Infração:</strong> {item.infracao}</p>
+                <p className="mt-3"><strong>Punição/Advertência:</strong> {item.punicao}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="grid gap-6 md:grid-cols-2">
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">8. Organograma</h2>
+
+            <div className="mt-8 rounded-[2rem] border border-white/10 bg-black/20 p-6">
+              <h3 className="text-2xl font-semibold">Nossa equipe</h3>
+              <div className="mt-6 grid gap-6 sm:grid-cols-2">
+                {[
+                  ['Felipe Gabriel Monteiro Silva', 'CEO'],
+                  ['Kauã Cardoso Rodrigues', 'Diretor de Operações'],
+                  ['Rhuan Gustavo Xavier', 'Diretor de Marketing e Comercial'],
+                  ['Victor Gabriel Dias', 'Diretor de Finanças'],
+                ].map(([nome, cargo], index) => (
+                  <div key={nome} className="rounded-[1.75rem] border border-white/10 bg-zinc-950/60 p-5 text-center">
+                    <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-full border border-white/15 bg-gradient-to-br from-zinc-800 to-zinc-700 text-2xl font-black text-white shadow-lg">
+                      {nome.split(' ').map((parte) => parte[0]).slice(0, 2).join('')}
+                    </div>
+                    <p className="mt-4 text-lg font-semibold text-white">{nome}</p>
+                    <p className="mt-1 text-sm text-zinc-400">{cargo}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="mt-8 rounded-[2rem] border border-white/10 bg-black/20 p-6">
+              <h3 className="text-2xl font-semibold">Tabela organizacional</h3>
+              <div className="mt-6 space-y-5 text-zinc-300">
+                <div className="mx-auto max-w-sm rounded-2xl border border-white/10 bg-zinc-950/70 p-5 text-center shadow-sm">
+                  <p className="text-xl font-semibold text-white">Felipe Gabriel Monteiro Silva</p>
+                  <p className="mt-2 text-sm text-zinc-400">CEO</p>
+                </div>
+
+                <div className="grid gap-4 md:grid-cols-3">
+                  <div className="rounded-2xl border border-white/10 bg-zinc-950/70 p-5 text-center">
+                    <p className="text-lg font-semibold text-white">Victor Gabriel Dias</p>
+                    <p className="mt-2 text-sm text-zinc-400">Diretor de Finanças</p>
+                  </div>
+                  <div className="rounded-2xl border border-white/10 bg-zinc-950/70 p-5 text-center">
+                    <p className="text-lg font-semibold text-white">Kauã Cardoso Rodrigues</p>
+                    <p className="mt-2 text-sm text-zinc-400">Diretor de Operações</p>
+                  </div>
+                  <div className="rounded-2xl border border-white/10 bg-zinc-950/70 p-5 text-center">
+                    <p className="text-lg font-semibold text-white">Rhuan Gustavo Xavier</p>
+                    <p className="mt-2 text-sm text-zinc-400">Diretor de Marketing e Comercial</p>
+                  </div>
+                </div>
+
+                <div className="grid gap-4 md:grid-cols-2">
+                  <div className="rounded-2xl border border-white/10 bg-zinc-950/70 p-5 text-center">
+                    <p className="text-lg font-semibold text-white">Supervisor de Atendimento</p>
+                    <p className="mt-2 text-sm text-zinc-400">Orçamentos e contato com clientes</p>
+                  </div>
+                  <div className="rounded-2xl border border-white/10 bg-zinc-950/70 p-5 text-center">
+                    <p className="text-lg font-semibold text-white">Supervisor Técnico</p>
+                    <p className="mt-2 text-sm text-zinc-400">Serviços, qualidade e execução</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">9. Cargos e Funções</h2>
+            <div className="mt-6 space-y-4 text-zinc-300">
+              {cargos.map(([cargo, funcao]) => (
+                <div key={cargo}>
+                  <p className="font-semibold text-white">{cargo}</p>
+                  <p>{funcao}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+          <h2 className="text-3xl font-bold">10. Recursos Humanos</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            <div className="rounded-3xl border border-white/10 p-6">
+              <h3 className="text-xl font-semibold">Processo Seletivo</h3>
+              <p className="mt-4 text-zinc-300">Triagem de currículo, entrevista inicial, teste prático na área automotiva, avaliação comportamental, entrevista final e contratação.</p>
+            </div>
+            <div className="rounded-3xl border border-white/10 p-6">
+              <h3 className="text-xl font-semibold">Departamento Pessoal</h3>
+              <p className="mt-4 text-zinc-300">Vale-transporte, vale-alimentação, bonificação por metas, comissão sobre vendas de produtos e treinamento técnico interno.</p>
+            </div>
+            <div className="rounded-3xl border border-white/10 p-6">
+              <h3 className="text-xl font-semibold">Média Salarial</h3>
+              <p className="mt-4 text-zinc-300">Entre R$ 5.000 e R$ 12.500, variando conforme setor, cargo, produtividade e vendas.</p>
+            </div>
+            <div className="rounded-3xl border border-white/10 p-6">
+              <h3 className="text-xl font-semibold">Quantidade de Funcionários</h3>
+              <p className="mt-4 text-zinc-300">10 colaboradores diretos, além de apoio terceirizado para manutenção e suporte técnico.</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="grid gap-6 md:grid-cols-2">
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">11. Cadastro de Clientes e Meios de Pagamento</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              A empresa utiliza um sistema digital de cadastro com nome completo, CPF, telefone, email, endereço, histórico de serviços, produtos comprados e preferências do cliente. Os pagamentos podem ser realizados por PIX, dinheiro, transferência bancária, cartão de débito e crédito.
+            </p>
+          </div>
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">12. Análise da Concorrência</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              Os concorrentes da região costumam oferecer lavagens básicas e poucos serviços especializados. A Apex Auto se diferencia ao investir em estrutura organizada, variedade de serviços, fornecimento de produtos, atendimento mais próximo, acabamento superior e presença digital constante.
+            </p>
+          </div>
+        </section>
+
+        <section className="grid gap-6 md:grid-cols-2">
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">13. Diferencial Competitivo</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              Os clientes devem escolher a Apex Auto porque a empresa une atendimento de qualidade, variedade de serviços, bons produtos, cuidado com cada veículo, preços justos e compromisso real com resultado e confiança.
+            </p>
+          </div>
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">14. Público-Alvo</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              Homens e mulheres de 18 a 60 anos, motoristas do dia a dia, famílias, trabalhadores, proprietários de carros populares, caminhonetes e veículos de uso profissional, que valorizam limpeza, conservação, estética, praticidade e bom atendimento.
+            </p>
+          </div>
+        </section>
+
+        <section id="produtos" className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+          <h2 className="text-3xl font-bold">15. Produtos e Serviços</h2>
+          <p className="mt-4 text-zinc-300">A Apex Auto trabalha com serviços de estética automotiva e também como fornecedora de produtos para cuidados automotivos, atendendo clientes finais e profissionais da área.</p>
+
+          <div className="mt-10">
+            <h3 className="text-2xl font-semibold">Serviços automotivos</h3>
+            <div className="mt-6 grid gap-6 md:grid-cols-3">
+              {servicos.map((item) => (
+                <div key={item.nome} className="overflow-hidden rounded-[2rem] border border-white/10 bg-black/20">
+                  <img src={item.img} alt={item.nome} className="h-56 w-full object-cover" />
+                  <div className="p-6">
+                    <h3 className="text-xl font-semibold">{item.nome}</h3>
+                    <p className="mt-3 text-2xl font-bold">{item.preco}</p>
+                    <p className="mt-3 text-zinc-300">{item.promo}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-12 rounded-[2rem] border border-white/10 bg-black/20 p-6">
+            <h3 className="text-2xl font-semibold">Catálogo de serviços da empresa</h3>
+            <div className="mt-6 grid gap-4 md:grid-cols-2 text-zinc-300">
+              <div>• Desinfecção</div>
+              <div>• Enceramento</div>
+              <div>• Higienização Interna</div>
+              <div>• Lavagem Completa</div>
+              <div>• Lavagem a Seco</div>
+              <div>• Limpeza de Estofados</div>
+              <div>• Polimento</div>
+              <div>• Serviços Especiais</div>
+              <div>• Lavagem Comum</div>
+              <div>• Lavagem Gran Premium</div>
+              <div>• Lavagem de Motor e Chassi</div>
+              <div>• Envelopamento</div>
+              <div>• Pintura</div>
+              <div>• Restauração de Plásticos</div>
+            </div>
+          </div>
+
+          <div className="mt-12">
+            <h3 className="text-2xl font-semibold">Produtos automotivos</h3>
+            <p className="mt-3 text-zinc-300">Também atuamos como fornecedores de produtos de estética automotiva, com itens para limpeza, proteção e acabamento.</p>
+            <div className="mt-6 grid gap-6 md:grid-cols-4">
+              {produtos.map((item) => (
+                <div key={item.nome} className="overflow-hidden rounded-[2rem] border border-white/10 bg-black/20">
+                  {item.img ? (
+                    <img src={item.img} alt={item.nome} className="h-48 w-full object-cover" />
+                  ) : item.tipo === 'mock-shampoo' ? (
+                    <div className="flex h-48 items-center justify-center bg-gradient-to-br from-zinc-900 via-zinc-800 to-lime-400/70 p-5">
+                      <div className="flex h-full w-full items-center justify-center rounded-[1.5rem] border border-white/10 bg-black/30">
+                        <div className="text-center">
+                          <p className="text-xs uppercase tracking-[0.3em] text-zinc-300">Vonixx</p>
+                          <p className="mt-3 text-3xl font-black text-white">V-ECO</p>
+                          <p className="mt-2 text-sm text-zinc-200">Shampoo automotivo</p>
+                        </div>
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="flex h-48 items-center justify-center bg-gradient-to-br from-zinc-950 via-zinc-900 to-cyan-500/50 p-5">
+                      <div className="flex h-full w-full items-center justify-center rounded-[1.5rem] border border-white/10 bg-black/30">
+                        <div className="text-center">
+                          <p className="text-xs uppercase tracking-[0.3em] text-zinc-300">Vonixx</p>
+                          <p className="mt-3 text-3xl font-black text-cyan-300">SINERGY</p>
+                          <p className="mt-2 text-sm text-zinc-200">Spray para rodas</p>
+                        </div>
+                      </div>
+                    </div>
+                  )}
+                  <div className="p-5">
+                    <h4 className="text-lg font-semibold">{item.nome}</h4>
+                    <p className="mt-2 text-xl font-bold">{item.preco}</p>
+                    <p className="mt-2 text-sm text-zinc-300">{item.promo}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="grid gap-6 md:grid-cols-2">
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">16. Tipos de Estoques</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              A empresa trabalha com estoque físico de produtos automotivos disponíveis para venda, estoque de uso interno para execução dos serviços, e estoque digital em sistema para controle de entrada, saída, validade, fornecedores e reposição.
+            </p>
+          </div>
+          <div id="marketing" className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">17. Plano de Marketing</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              Divulgação em Instagram, TikTok, Facebook e Google Meu Negócio; vídeos de antes e depois; promoções de lavagem e higienização; campanhas de indicação; combos de serviços; divulgação de produtos; atendimento rápido no WhatsApp e produção de conteúdo para gerar confiança e atrair clientes da região.
+            </p>
+          </div>
+        </section>
+
+        <section className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+          <h2 className="text-3xl font-bold">18. Plano de Negócios</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            <div className="rounded-3xl border border-white/10 p-6 text-zinc-300">
+              <p><strong>Investimento dos sócios:</strong> R$ 100.000 por sócio</p>
+              <p className="mt-3"><strong>Capital inicial:</strong> R$ 500.000</p>
+              <p className="mt-3"><strong>Gastos iniciais:</strong> aluguel do ponto, equipamentos de lavagem, compressores, aspiradores, produtos, reforma, móveis, sistema, marketing inicial, documentação e capital de giro.</p>
+            </div>
+            <div className="rounded-3xl border border-white/10 p-6 text-zinc-300">
+              <p><strong>Previsão financeira:</strong> faturamento crescente com serviços diários e venda de produtos nos primeiros 12 meses</p>
+              <p className="mt-3"><strong>Resultado esperado:</strong> equilíbrio no início e aumento do lucro conforme fidelização dos clientes e crescimento das vendas.</p>
+              <p className="mt-3"><strong>Divisão dos lucros:</strong> proporcional à participação societária, após reserva para manutenção, estoque e reinvestimento.</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="grid gap-6 md:grid-cols-2">
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">19. Projeto Sustentabilidade</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              A empresa promove uso consciente da água, descarte correto de embalagens e resíduos químicos, redução de papel com processos digitais e preferência por produtos e fornecedores com responsabilidade ambiental.
+            </p>
+          </div>
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
+            <h2 className="text-3xl font-bold">20. Projeto Social</h2>
+            <p className="mt-6 leading-8 text-zinc-300">
+              A Apex Auto desenvolve um projeto social com arrecadação solidária, apoio a ações comunitárias em Brazlândia e incentivo à formação de jovens interessados em aprender sobre estética automotiva e atendimento profissional.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer className="border-t border-white/10 px-6 py-10 text-sm text-zinc-400">
+        <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-3">
+          <div>
+            <p className="text-lg font-semibold text-white">Apex Auto</p>
+            <p className="mt-3 leading-7">
+              Estética automotiva, serviços especializados e fornecimento de produtos profissionais para Brazlândia e região.
+            </p>
+          </div>
+
+          <div>
+            <p className="text-lg font-semibold text-white">Contato e redes</p>
+            <div className="mt-3 space-y-2 leading-7">
+              <p>Email comercial: contato@apexauto.com.br</p>
+              <p>Facebook: facebook.com/ApexAuto</p>
+              <p>Instagram: instagram.com/ApexAuto</p>
+              <p>TikTok: tiktok.com/@ApexAuto</p>
+              <p>X: x.com/ApexAuto</p>
+            </div>
+          </div>
+
+          <div>
+            <p className="text-lg font-semibold text-white">Suporte</p>
+            <p className="mt-3 leading-7">
+              Em caso de dúvidas, problemas com pedidos, serviços ou atendimento, entre em contato com nosso suporte pelo email:
+            </p>
+            <p className="mt-3 font-semibold text-white">suporte@apexauto.com.br</p>
+          </div>
+        </div>
+
+        <div className="mx-auto mt-8 max-w-7xl border-t border-white/10 pt-6 text-center">
+          © 2026 Apex Auto — projeto empresarial de estética automotiva completo.
+        </div>
+      </footer>
+    </div>
+  );
+}
